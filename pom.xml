@@ -17,7 +17,7 @@
 
     <properties>
         <java.version>17</java.version>
-        <agentscope-bom.version>2.0.1</agentscope-bom.version>
+        <agentscope-bom.version>2.0.5</agentscope-bom.version>
     </properties>
 
     <dependencyManagement>
