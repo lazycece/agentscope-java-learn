@@ -7,4 +7,5 @@ agentscope:
     api-key: ${DEEPSEEK_API_KEY}
     base-url: https://api.deepseek.com
     model-name: deepseek-v4-flash
+    stream: true
 
